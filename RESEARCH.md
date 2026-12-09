@@ -31,3 +31,7 @@ These are proposed formal results, not yet compiler-verified. The authoring envi
 - Core Lean only for the first experiment; evaluate Mathlib when necessary.
 - No global philosophical axioms, no canonical interpretation, no license selected yet.
 - CI configured; initial build status unverified.
+
+## RQ-002 — Asimov's Three Laws and trolley problems (active)
+
+See [model, benchmark predictions, and limitations](docs/AsimovTrolley.md). This smaller initial experiment compares four first-law readings on shared scenarios, including moral deadlock, human orders, and self-sacrifice. The Kant work is retained but deferred. Build status for the new proof scripts is unverified at authoring time.

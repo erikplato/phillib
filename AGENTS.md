@@ -1,7 +1,7 @@
 # PhilLib — experimental formal philosophy in Lean 4
 
 ## Research objective
-Build a small, pluralistic library of machine-checkable philosophical arguments, inspired by formalization of constitutional law in Lean. The purpose is not to prove one philosophy correct, but to expose and compare competing assumptions, interpretations and consequences. Start with Kant's Groundwork of the Metaphysics of Morals, especially the Formula of Universal Law (Akademie 4:421–424). The name PhilLib is provisional.
+Build a small, pluralistic library of machine-checkable philosophical arguments, inspired by formalization of constitutional law in Lean. The purpose is not to prove one philosophy correct, but to expose and compare competing assumptions, interpretations and consequences. The current first coding experiment is Asimov's Three Laws and trolley problems (see docs/AsimovTrolley.md). The earlier philosophical target was Kant's Groundwork of the Metaphysics of Morals, especially the Formula of Universal Law (Akademie 4:421–424). The name PhilLib is provisional.
 
 ## Research principles
 - Separate source passages, interpretive choices, object-level principles, factual/model assumptions and derived results. Record textual references, including edition and page when available.
@@ -12,7 +12,10 @@ Build a small, pluralistic library of machine-checkable philosophical arguments,
 - No `sorry` or `admit` in claimed verified results. Clearly label unfinished work and illustrative models. Run `lake build` and report actual outcomes.
 - Prefer small, reviewable changes and reproducible examples. Do not invent citations or describe an interpretation as historically established without checking primary or scholarly sources.
 
-## First experiment
+## Current experiment: Asimov and trolley problems
+Keep this model finite, deterministic, and dependency-free. Compare strict feasibility, active-harm priority, passive-harm priority, and aggregate harm minimization explicitly. Preserve tied choices and distinguish normative infeasibility from contradiction. Treat lower-law tie-breaking, harm counts, and action/inaction attribution as modeling choices rather than textual entailments. See `docs/AsimovTrolley.md` for current assumptions and next questions. Run `lake build` and record actual verification results.
+
+## Earlier Kant experiment (deferred, retained)
 1. Inspect the local Lean/Lake installation and existing repository. Initialize a small Lean 4 project if needed; propose dependencies before adding them. Start with core Lean if sufficient; add Mathlib when justified.
 2. Define a shared, explicit representation of agents, circumstances, actions, ends, maxims and universal adoption. Use a finite model initially if useful. Make clear where the representation idealizes human behavior.
 3. Develop separate criteria for logical conceivability, practical self-defeat and rational willability. These are provisional analytical distinctions, not an authoritative taxonomy or necessarily exclusive readings of Kant.
