@@ -1,0 +1,6 @@
+name = "phillib"
+version = "0.1.0"
+defaultTargets = ["PhilLib"]
+
+[[lean_lib]]
+name = "PhilLib"
